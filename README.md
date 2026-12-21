@@ -3,9 +3,7 @@
 Exploratory data analysis of 10,324 delivery records to find what is linked to late deliveries and logistics costs.
 
 ## Quick Links
-- **Notebook:** [FedEx_Logistics_EDA.ipynb](https://github.com/BalogunAyinla/FedEx-Logistics-EDA/blob/main/FedEx_Logistics_EDA.ipynb)
-- **Open in Google Colab:** [Run the notebook](https://colab.research.google.com/github/BalogunAyinla/FedEx-Logistics-EDA/blob/main/FedEx_Logistics_EDA.ipynb)
-- **Dataset:** [SCMS_Delivery_History_Dataset.csv](https://github.com/BalogunAyinla/FedEx-Logistics-EDA/blob/main/SCMS_Delivery_History_Dataset.csv)
+
 - **Video Presentation:** [Watch on Google Drive](https://drive.google.com/file/d/1oACW7S8M8SfobcBhdf5IwOIBqhuilEP_/view?usp=sharing)
 
 ## Project Overview
