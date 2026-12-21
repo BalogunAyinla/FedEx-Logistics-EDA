@@ -8,8 +8,6 @@ Exploratory data analysis of 10,324 delivery records to find what is linked to l
 - **Dataset (CSV):** [Open on Google Drive](https://drive.google.com/file/d/1YxDidAo5k6dxRlr3sx156yyi3CBs7HN_/view?usp=sharing)
 - **Video Presentation:** [Watch on Google Drive](https://drive.google.com/file/d/1oACW7S8M8SfobcBhdf5IwOIBqhuilEP_/view?usp=sharing)
 
-- **Video Presentation:** [Watch on Google Drive](https://drive.google.com/file/d/1oACW7S8M8SfobcBhdf5IwOIBqhuilEP_/view?usp=sharing)
-
 ## Project Overview
 FedEx Logistics ships health products, mainly HIV medicines and test kits, to many countries. This project looks at what is linked to late deliveries, freight cost and insurance cost, and suggests ways to improve delivery reliability and control costs.
 
