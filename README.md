@@ -4,6 +4,10 @@ Exploratory data analysis of 10,324 delivery records to find what is linked to l
 
 ## Quick Links
 
+- **Notebook (.ipynb):** [Open on Google Drive](https://drive.google.com/file/d/1E4zkspZ4UZOsJHbPy_BxgC690O8ALYyC/view?usp=sharing)
+- **Dataset (CSV):** [Open on Google Drive](https://drive.google.com/file/d/1YxDidAo5k6dxRlr3sx156yyi3CBs7HN_/view?usp=sharing)
+- **Video Presentation:** [Watch on Google Drive](https://drive.google.com/file/d/1oACW7S8M8SfobcBhdf5IwOIBqhuilEP_/view?usp=sharing)
+
 - **Video Presentation:** [Watch on Google Drive](https://drive.google.com/file/d/1oACW7S8M8SfobcBhdf5IwOIBqhuilEP_/view?usp=sharing)
 
 ## Project Overview
@@ -47,9 +51,10 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, Google Colab
 - Results show links between factors, not proven causes
 
 ## How to Run
-1. Click the "Open in Google Colab" link above
-2. Upload `SCMS_Delivery_History_Dataset.csv` to the Colab files panel
-3. Select Runtime, then Run all
+1. Download the dataset from the link above
+2. Open the notebook in Google Colab
+3. Upload the CSV to the Colab files panel
+4. Select Runtime, then Run all
 
 ## Author
 Balogun  Abdulateef Ayinla
